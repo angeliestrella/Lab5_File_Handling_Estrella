@@ -1,0 +1,4 @@
+Welcome Angelie D. Estrella (ID: 2025-0590) to File Handling in Python!
+1: LINE 1
+2: LINE 2
+3: LINE 3
